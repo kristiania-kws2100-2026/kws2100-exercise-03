@@ -1,0 +1,29 @@
+{
+  "name": "kws2100-exercise-03",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "dev": "vite",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/kristiania-kws2100-2026/kws2100-exercise-03.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/kristiania-kws2100-2026/kws2100-exercise-03/issues"
+  },
+  "homepage": "https://github.com/kristiania-kws2100-2026/kws2100-exercise-03#readme",
+  "devDependencies": {
+    "vite": "^7.3.1"
+  },
+  "dependencies": {
+    "ol": "^10.7.0",
+    "react": "^19.2.3",
+    "react-dom": "^19.2.3"
+  }
+}
